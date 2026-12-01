@@ -167,9 +167,9 @@ export default function DiscographyPage() {
     <div>
       <div className="flex flex-col md:flex-row justify-between items-start md:items-end border-b pb-4 mb-8 gap-4">
         <div>
-          <h2 className="text-2xl font-bold text-gray-800 dark:text-gray-100">
+          <h1 className="text-2xl font-bold text-gray-800 dark:text-gray-100">
             Discography
-          </h2>
+          </h1>
           <p className="text-sm text-gray-500">
             Daftar lengkap rilisan single dan album lagu {profile.name_global}.
           </p>

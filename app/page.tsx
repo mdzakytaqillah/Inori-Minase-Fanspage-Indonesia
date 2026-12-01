@@ -1,11 +1,11 @@
 import data from "@/lib/info.json";
 import profileData from "@/lib/profile.json";
-import Link from "next/link";
 import { getDashboardData } from "@/lib/syncBlob";
+import { getSiteUrl } from "@/lib/siteConfig";
 
-// ==========================================
-// STRICT INTERFACES
-// ==========================================
+// Cache halaman selama 1 jam (ISR) agar navigasi ke beranda terasa instan
+export const revalidate = 3600;
+
 interface AgencyOrLabel {
   name: string;
   year_start: number;
@@ -27,54 +27,44 @@ interface ProfileData {
 
 const profile: ProfileData = profileData;
 
+// Helper tanggal hari ini berdasarkan zona waktu WIB (Asia/Jakarta)
+function getTodayWIB(): Date {
+  const wibString = new Date().toLocaleDateString("en-CA", {
+    timeZone: "Asia/Jakarta",
+  });
+  const [y, m, d] = wibString.split("-").map(Number);
+  return new Date(y, m - 1, d);
+}
+
 export default async function ProfilePage() {
-  // Foto Profil dari MAL Scraper
   const { personDB } = await getDashboardData();
   const imageUrl = personDB?.image_url || "";
 
-  // Logika Hitung Mundur Ulang Tahun
-  const today = new Date();
+  // Logika Hitung Mundur Ulang Tahun (Akurat terhadap WIB)
+  const today = getTodayWIB();
   const currentYear = today.getFullYear();
-  const seiyuuBirthday = new Date(profile.birthday);
-  let nextBday = new Date(
-    currentYear,
-    seiyuuBirthday.getMonth(),
-    seiyuuBirthday.getDate(),
-  );
+  const [bYear, bMonth, bDay] = profile.birthday.split("-").map(Number);
 
-  if (
-    today >
-    new Date(
-      currentYear,
-      seiyuuBirthday.getMonth(),
-      seiyuuBirthday.getDate() + 1,
-    )
-  ) {
-    nextBday = new Date(
-      currentYear + 1,
-      seiyuuBirthday.getMonth(),
-      seiyuuBirthday.getDate(),
-    );
+  let nextBday = new Date(currentYear, bMonth - 1, bDay);
+  if (today > nextBday) {
+    nextBday = new Date(currentYear + 1, bMonth - 1, bDay);
   }
 
   const diffTime = nextBday.getTime() - today.getTime();
-  const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
-  // Tampilkan hanya jika jaraknya <= 90 hari (sekitar 3 bulan)
+  const diffDays = Math.round(diffTime / (1000 * 60 * 60 * 24));
   const isBdaySeason = diffDays <= 90 && diffDays >= 0;
 
   // Hitung Umur
-  let age = today.getFullYear() - seiyuuBirthday.getFullYear();
-
+  let age = currentYear - bYear;
   if (
-    today.getMonth() - seiyuuBirthday.getMonth() < 0 ||
-    (today.getMonth() - seiyuuBirthday.getMonth() === 0 &&
-      today.getDate() < seiyuuBirthday.getDate())
+    today.getMonth() < bMonth - 1 ||
+    (today.getMonth() === bMonth - 1 && today.getDate() < bDay)
   ) {
     age--;
   }
 
   // Format Tanggal Lahir
-  const formattedBirthday = new Date(profile.birthday).toLocaleDateString(
+  const formattedBirthday = new Date(bYear, bMonth - 1, bDay).toLocaleDateString(
     "id-ID",
     {
       year: "numeric",
@@ -83,13 +73,11 @@ export default async function ProfilePage() {
     },
   );
 
-  // Agensi/Label Saat Ini & Terdahulu
   const currentAgencies = profile.agency.filter((a) => a.year_end === null);
   const pastAgencies = profile.agency.filter((a) => a.year_end !== null);
   const currentLabels = profile.label_music.filter((l) => l.year_end === null);
-  const pastLabels = profile.label_music.filter((a) => a.year_end !== null);
+  const pastLabels = profile.label_music.filter((l) => l.year_end !== null);
 
-  // Kelompokkan Official Links berdasarkan tipe
   const officialLinks = data.official_links.reduce<
     Record<string, typeof data.official_links>
   >((acc, link) => {
@@ -98,30 +86,65 @@ export default async function ProfilePage() {
     return acc;
   }, {});
 
+  // Structured Data (JSON-LD)
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        name: `${profile.name_global} Fanspage Indonesia`,
+        url: getSiteUrl(),
+        inLanguage: "id-ID",
+        description: `Ensiklopedia penggemar ${profile.name_global} (${profile.name}) berbahasa Indonesia.`,
+      },
+      {
+        "@type": "Person",
+        name: profile.name_global,
+        alternateName: [
+          profile.name,
+          profile.name_romanized,
+          profile.nickname,
+          profile.nickname_romanized,
+        ],
+        birthDate: profile.birthday,
+        jobTitle: ["Voice Actress (Seiyuu)", "Singer"],
+        image: imageUrl || undefined,
+        affiliation: currentAgencies.map((a) => ({
+          "@type": "Organization",
+          name: a.name,
+        })),
+        sameAs: data.official_links.map((l) => l.url),
+      },
+    ],
+  };
+
   return (
     <div className="space-y-12">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+
       {/* SECTION 1: PROFILE */}
       <section className="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col md:flex-row gap-8 items-center md:items-start">
-        {/* Foto Profil */}
         <div className="relative h-40 md:h-48 shadow-md border-4 border-sky-50 flex-shrink-0 bg-slate-100">
           {imageUrl && (
             <img
               src={imageUrl}
-              alt={profile.name_global}
-              className="w-full h-full"
+              alt={`${profile.name_global} (${profile.name})`}
+              className="w-full h-full object-cover"
             />
           )}
         </div>
 
-        {/* Informasi Pribadi */}
         <div className="flex-1 text-center md:text-left space-y-4">
           <div>
-            <h2 className="text-3xl font-extrabold text-gray-800">
+            <h1 className="text-3xl font-extrabold text-gray-800">
               {profile.name}
-            </h2>
-            <h3 className="text-xl font-bold text-sky-600">
+            </h1>
+            <h2 className="text-xl font-bold text-sky-600">
               {profile.name_romanized}
-            </h3>
+            </h2>
             <p className="text-sm text-gray-500 font-medium mt-1">
               Panggilan: {profile.nickname} / {profile.nickname_romanized}
             </p>
@@ -132,11 +155,11 @@ export default async function ProfilePage() {
               <span className="block text-xs font-bold text-gray-400 uppercase">
                 Tanggal Lahir
               </span>
-              <span className="font-semibold text-gray-800">
+              <span className="font-semibold text-gray-800 block">
                 {formattedBirthday} ({age} Tahun)
               </span>
               {isBdaySeason && (
-                <span className="block mt-1 text-xs font-bold text-pink-500 bg-pink-50 px-2 py-1 rounded inline-block animate-pulse">
+                <span className="mt-1 text-xs font-bold text-pink-500 bg-pink-50 px-2 py-1 rounded inline-block animate-pulse">
                   🎉{" "}
                   {diffDays === 0
                     ? "Hari ini Ulang Tahun!"
@@ -144,6 +167,7 @@ export default async function ProfilePage() {
                 </span>
               )}
             </div>
+
             <div className="bg-slate-50 p-3 rounded-lg border border-slate-100">
               <span className="block text-xs font-bold text-gray-400 uppercase">
                 Fisik
@@ -152,6 +176,7 @@ export default async function ProfilePage() {
                 {profile.height} • Gol. Darah {profile.blood_type}
               </span>
             </div>
+
             <div className="bg-slate-50 p-3 rounded-lg border border-slate-100">
               <span className="block text-xs font-bold text-gray-400 uppercase">
                 Agensi
@@ -161,16 +186,14 @@ export default async function ProfilePage() {
                   {agency.name} ({agency.year_start} - Sekarang)
                 </p>
               ))}
-
-              {/* Agensi Terdahulu (Optional) */}
-              {pastAgencies.length > 0 &&
-                pastAgencies.map((pastAgency, idx) => (
-                  <p key={idx} className="text-xs text-gray-500">
-                    {pastAgency.name} ({pastAgency.year_start} -{" "}
-                    {pastAgency.year_end})
-                  </p>
-                ))}
+              {pastAgencies.map((pastAgency, idx) => (
+                <p key={idx} className="text-xs text-gray-500">
+                  {pastAgency.name} ({pastAgency.year_start} -{" "}
+                  {pastAgency.year_end})
+                </p>
+              ))}
             </div>
+
             <div className="bg-slate-50 p-3 rounded-lg border border-slate-100">
               <span className="block text-xs font-bold text-gray-400 uppercase">
                 Label Musik
@@ -185,15 +208,12 @@ export default async function ProfilePage() {
                   </p>
                 </div>
               ))}
-
-              {/* Label Terdahulu (Optional) */}
-              {pastLabels.length > 0 &&
-                pastLabels.map((pastLabel, idx) => (
-                  <p key={idx} className="text-xs text-gray-500">
-                    {pastLabel.name} ({pastLabel.year_start} -{" "}
-                    {pastLabel.year_end})
-                  </p>
-                ))}
+              {pastLabels.map((pastLabel, idx) => (
+                <p key={idx} className="text-xs text-gray-500">
+                  {pastLabel.name} ({pastLabel.year_start} -{" "}
+                  {pastLabel.year_end})
+                </p>
+              ))}
             </div>
           </div>
         </div>
@@ -222,7 +242,6 @@ export default async function ProfilePage() {
         <div className="relative border-l-2 border-blue-200 ml-3 md:ml-4 space-y-10">
           {data.story.map((st, idx) => (
             <div key={idx} className="relative pl-6 md:pl-8">
-              {/* Bulatan Mark Tahun */}
               <div className="absolute w-5 h-5 bg-blue-600 rounded-full -left-[11px] top-1 border-4 border-slate-50 shadow-sm"></div>
 
               <div className="bg-white p-5 md:p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
@@ -232,7 +251,7 @@ export default async function ProfilePage() {
                 <p
                   className="text-gray-600 leading-relaxed text-sm md:text-base text-justify"
                   dangerouslySetInnerHTML={{ __html: st.description }}
-                ></p>
+                />
               </div>
             </div>
           ))}
@@ -255,14 +274,15 @@ export default async function ProfilePage() {
               </h3>
               <div className="flex flex-wrap gap-3">
                 {officialLinks[type].map((link, idx) => (
-                  <Link
+                  <a
                     key={idx}
                     href={link.url}
                     target="_blank"
+                    rel="noopener noreferrer"
                     className="px-4 py-2 bg-slate-50 text-slate-700 hover:bg-blue-600 hover:text-white border border-gray-200 rounded-lg text-sm font-medium transition-colors"
                   >
                     {link.name}
-                  </Link>
+                  </a>
                 ))}
               </div>
             </div>
@@ -284,20 +304,21 @@ export default async function ProfilePage() {
               <span className="text-[10px] uppercase font-bold text-blue-500 mb-1">
                 {link.type}
               </span>
-              <h4 className="font-bold text-gray-800 text-lg mb-2">
+              <h3 className="font-bold text-gray-800 text-lg mb-2">
                 {link.name}
-              </h4>
+              </h3>
               <p className="text-sm text-gray-500 mb-4 flex-1">
                 {link.description}
               </p>
 
-              <Link
+              <a
                 href={link.url}
                 target="_blank"
+                rel="noopener noreferrer"
                 className="mt-auto w-full text-center px-4 py-2 bg-blue-50 text-blue-600 hover:bg-blue-600 hover:text-white rounded-lg text-sm font-medium transition-colors"
               >
                 Kunjungi Portal
-              </Link>
+              </a>
             </div>
           ))}
         </div>
