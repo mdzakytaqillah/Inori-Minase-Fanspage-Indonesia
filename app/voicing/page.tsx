@@ -8,7 +8,13 @@ import {
   TopSeiyuu,
 } from "@/lib/syncBlob";
 
-export const metadata: Metadata = { title: "Voicing Data" };
+export const revalidate = 3600;
+
+export const metadata: Metadata = {
+  title: "Daftar Peran Karakter Anime",
+  description: `Daftar karakter anime yang disuarakan oleh ${profile.name_global} (${profile.name}), anime yang sedang dan akan tayang, top karakter favorit, serta peringkat Seiyuu dari MyAnimeList.`,
+  alternates: { canonical: "/voicing" },
+};
 
 // --- INTERFACES & HELPER COMPONENTS ---
 
@@ -187,7 +193,7 @@ export default async function VoicingPage() {
   // 1. Ambil data dari Blob
   const { animeDB, personDB, topSeiyuuDB } = await getDashboardData();
   const voices: ScrapedVoiceRole[] = personDB?.voices || [];
-  const topSeiyuus: TopSeiyuu[] = topSeiyuuDB || [];
+  const topSeiyuus: TopSeiyuu[] = topSeiyuuDB.data || [];
   const seiyuuMALId = profile.seiyuu_MALid;
 
   // 2. Kalkulasi Sekilas Statistik
@@ -366,9 +372,9 @@ export default async function VoicingPage() {
   return (
     <div className="space-y-12 pb-10">
       <section className="bg-slate-50 dark:bg-sky-50 border border-sky-100 p-6 rounded-xl">
-        <h2 className="text-2xl font-bold text-gray-800 mb-2">
+        <h1 className="text-2xl font-bold text-gray-800 mb-2">
           Peran Karakter
-        </h2>
+        </h1>
         <p className="text-sm text-gray-600">
           Seluruh data pada halaman ini didapatkan secara hibrida melalui
           Scraper MyAnimeList Lokal dan Official MyAnimeList API.
@@ -439,9 +445,17 @@ export default async function VoicingPage() {
           <div className="flex flex-col justify-between gap-8 h-full">
             {/* --- Ranking Seiyuu --- */}
             <div>
-              <h3 className="text-sm font-black text-slate-700 uppercase tracking-widest mb-4">
-                🏆 Ranking Seiyuu
-              </h3>
+              <div className="mb-4">
+                <h3 className="text-sm font-black text-slate-700 uppercase tracking-widest">
+                  🏆 Ranking Seiyuu (Top {topSeiyuuDB.target_total})
+                </h3>
+                <p className="text-[11px] text-slate-500 mt-1">
+                  *Kriteria: Minimal telah memerankan{" "}
+                  <strong className="text-slate-700">
+                    {topSeiyuuDB.min_characters} karakter berbeda
+                  </strong>
+                </p>
+              </div>
               <div className="flex flex-col gap-3">
                 {adjacentSeiyuus.map((s) => (
                   <a

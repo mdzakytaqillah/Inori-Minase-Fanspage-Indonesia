@@ -1,6 +1,6 @@
 import data from "@/lib/info.json";
 import profileData from "@/lib/profile.json";
-import { getDashboardData } from "@/lib/syncBlob";
+import { getPersonData } from "@/lib/syncBlob";
 import { getSiteUrl } from "@/lib/siteConfig";
 
 // Cache halaman selama 1 jam (ISR) agar navigasi ke beranda terasa instan
@@ -37,7 +37,7 @@ function getTodayWIB(): Date {
 }
 
 export default async function ProfilePage() {
-  const { personDB } = await getDashboardData();
+  const personDB = await getPersonData();
   const imageUrl = personDB?.image_url || "";
 
   // Logika Hitung Mundur Ulang Tahun (Akurat terhadap WIB)

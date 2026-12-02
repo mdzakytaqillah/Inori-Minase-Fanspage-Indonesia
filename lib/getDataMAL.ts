@@ -212,3 +212,51 @@ export async function getTopPeopleIds(limit: number): Promise<number[]> {
   });
   return ids;
 }
+
+export async function scrapeCharacterFavorites(
+  characterId: number,
+): Promise<{ name: string; favorites: number } | null> {
+  if (process.env.NODE_ENV !== "development") {
+    throw new Error("401: Unauthorized Access");
+  }
+
+  if (isNaN(characterId)) {
+    throw new Error("400: Invalid Character ID");
+  }
+
+  const res = await fetch(`https://myanimelist.net/character/${characterId}`, {
+    headers: {
+      "User-Agent":
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36",
+      "Accept-Language": "en-US,en;q=0.9",
+    },
+    cache: "no-store",
+  });
+
+  if (!res.ok) {
+    if (res.status === 404) return null;
+    throw new Error(`MAL merespons dengan status ${res.status}`);
+  }
+
+  const html = await res.text();
+  const $ = cheerio.load(html);
+
+  // Nama bersih berada di h1.title-name (tanpa teks kanji di dalam <small>)
+  const name =
+    $("h1.title-name").first().text().replace(/\s+/g, " ").trim() ||
+    `ID ${characterId}`;
+
+  // Teks "Member Favorites: 48,670" berada di td.borderClass pertama di dalam #content
+  const sidebarText =
+    $("#content table td.borderClass").first().text() || $("#content").text();
+
+  const match = sidebarText.match(/Member Favorites:\s*([\d,]+)/i);
+  if (!match || !match[1]) {
+    throw new Error("Format Member Favorites tidak ditemukan pada halaman MAL.");
+  }
+
+  return {
+    name,
+    favorites: parseInt(match[1].replace(/,/g, ""), 10),
+  };
+}

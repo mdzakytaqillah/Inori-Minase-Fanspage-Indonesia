@@ -3,7 +3,13 @@ import profile from "@/lib/profile.json";
 import { getDashboardData, CachedAnime, TopSeiyuu } from "@/lib/syncBlob";
 import GenreClient from "./GenreClient";
 
-export const metadata: Metadata = { title: "Voice Role Statistics" };
+export const revalidate = 3600;
+
+export const metadata: Metadata = {
+  title: "Statistik Peran Suara",
+  description: `Statistik peran suara karakter anime dari ${profile.name_global} (${profile.name}), top genre dan karakter terfavorit, serta peringkat Seiyuu dari MyAnimeList.`,
+  alternates: { canonical: "/voicing/stats" },
+};
 
 const seiyuuMALId = profile.seiyuu_MALid;
 
@@ -86,7 +92,7 @@ export default async function StatsPage() {
     .filter((char) => char.favorites >= 1000)
     .sort((a, b) => b.favorites - a.favorites);
 
-  const topSeiyuus: TopSeiyuu[] = topSeiyuuDB || [];
+  const topSeiyuus: TopSeiyuu[] = topSeiyuuDB.data || [];
 
   return (
     <div className="p-6 max-w-7xl mx-auto space-y-12 bg-slate-50 min-h-screen">
@@ -150,15 +156,29 @@ export default async function StatsPage() {
         </div>
       </section>
 
-      {/* --- TOP 50 SEIYUU --- */}
+      {/* --- TOP SEIYUU --- */}
       {topSeiyuus.length > 0 && (
         <section className="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
           <div className="mb-6">
             <h2 className="text-xl font-extrabold text-slate-800">
-              🏆 Peringkat Top Seiyuu
+              🏆 Peringkat Top {topSeiyuuDB.target_total} Seiyuu
             </h2>
             <p className="text-xs text-slate-500 mt-1">
-              *Minimal telah memerankan 4 karakter berbeda.
+              *Kriteria pemeringkatan: Minimal telah memerankan{" "}
+              <strong className="text-slate-700">
+                {topSeiyuuDB.min_characters} karakter berbeda
+              </strong>{" "}
+              {topSeiyuuDB.updated_at && (
+                <span className="ml-1 text-slate-400">
+                  (Diperbarui:{" "}
+                  {new Date(topSeiyuuDB.updated_at).toLocaleDateString("id-ID", {
+                    day: "numeric",
+                    month: "long",
+                    year: "numeric",
+                  })}
+                  )
+                </span>
+              )}
             </p>
           </div>
 
