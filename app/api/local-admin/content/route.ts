@@ -65,8 +65,66 @@ function readJsonFile<T>(filePath: string): T {
   return JSON.parse(fs.readFileSync(filePath, "utf-8")) as T;
 }
 
+function isPrimitive(val: unknown): boolean {
+  return (
+    val === null ||
+    val === undefined ||
+    typeof val === "string" ||
+    typeof val === "number" ||
+    typeof val === "boolean"
+  );
+}
+
+function formatJsonCompactArrays(
+  value: unknown,
+  indent = 2,
+  level = 0,
+): string {
+  if (isPrimitive(value)) {
+    return value === undefined ? "null" : JSON.stringify(value);
+  }
+
+  const currentIndent = " ".repeat(indent * level);
+  const nextIndent = " ".repeat(indent * (level + 1));
+
+  if (Array.isArray(value)) {
+    if (value.length === 0) return "[]";
+
+    // Jika seluruh isi array adalah nilai primitif (misal category, lyricist, composer, arranger), tulis 1 baris
+    if (value.every(isPrimitive)) {
+      const inlineItems = value.map((item) =>
+        item === undefined ? "null" : JSON.stringify(item),
+      );
+      return `[${inlineItems.join(", ")}]`;
+    }
+
+    // Jika berisi object/nested array, pecah per baris seperti JSON.stringify(..., null, 2)
+    const blockItems = value.map(
+      (item) =>
+        `${nextIndent}${formatJsonCompactArrays(item, indent, level + 1)}`,
+    );
+    return `[\n${blockItems.join(",\n")}\n${currentIndent}]`;
+  }
+
+  if (typeof value === "object") {
+    const entries = Object.entries(value as Record<string, unknown>).filter(
+      ([, v]) => v !== undefined,
+    );
+    if (entries.length === 0) return "{}";
+
+    const lines = entries.map(
+      ([k, v]) =>
+        `${nextIndent}${JSON.stringify(k)}: ${formatJsonCompactArrays(v, indent, level + 1)}`,
+    );
+    return `{\n${lines.join(",\n")}\n${currentIndent}}`;
+  }
+
+  return JSON.stringify(value);
+}
+
 function writeJsonFile<T>(filePath: string, data: T): void {
-  fs.writeFileSync(filePath, JSON.stringify(data, null, 2), "utf-8");
+  const formatted = `${formatJsonCompactArrays(data, 2)}\n`;
+  fs.writeFileSync(filePath, formatted, "utf-8");
 }
 
 function getNowWibIso(): string {

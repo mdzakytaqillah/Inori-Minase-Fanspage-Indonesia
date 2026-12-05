@@ -1,5 +1,7 @@
+import Link from "next/link";
 import data from "@/lib/info.json";
 import profileData from "@/lib/profile.json";
+import discography from "@/lib/discography.json";
 import { getPersonData } from "@/lib/syncBlob";
 import { getSiteUrl } from "@/lib/siteConfig";
 
@@ -37,6 +39,7 @@ function getTodayWIB(): Date {
 }
 
 export default async function ProfilePage() {
+  const siteUrl = getSiteUrl();
   const personDB = await getPersonData();
   const imageUrl = personDB?.image_url || "";
 
@@ -86,6 +89,62 @@ export default async function ProfilePage() {
     return acc;
   }, {});
 
+  // Dynamic FAQ
+  const uniqueSongs = new Set<string>();
+  [...discography.album, ...discography.single].forEach((disc) => {
+    disc.trackList.forEach((track) => {
+      if (track.title?.trim()) uniqueSongs.add(track.title.trim());
+    });
+  });
+
+  const uniqueCharsMap = new Map<
+    number,
+    { mal_id: number; name: string; favorites: number }
+  >();
+  (personDB?.voices || []).forEach((v) => {
+    if (!uniqueCharsMap.has(v.character.mal_id)) {
+      uniqueCharsMap.set(v.character.mal_id, v.character);
+    }
+  });
+  const top3Chars = Array.from(uniqueCharsMap.values())
+    .sort((a, b) => b.favorites - a.favorites)
+    .slice(0, 3);
+
+  const agencySummary = currentAgencies
+    .map((a) => `${a.name} (sejak ${a.year_start})`)
+    .join(", ");
+  const labelSummary = currentLabels
+    .map((l) => `${l.name} (sejak ${l.year_start})`)
+    .join(", ");
+
+  const faqItems = [
+    {
+      question: `Siapa itu ${profile.name_global} (${profile.name})?`,
+      answer: `${profile.name_global} (${profile.name}), yang akrab disapa ${profile.nickname_romanized} (${profile.nickname}), adalah pengisi suara (seiyuu) dan penyanyi asal Jepang yang lahir pada ${formattedBirthday} (saat ini berusia ${age} tahun). Ia bernaung di bawah agensi ${agencySummary || "-"} serta label musik ${labelSummary || "-"}.`,
+    },
+    {
+      question: `Apa saja karakter anime paling populer yang disuarakan ${profile.name_global}?`,
+      answer:
+        top3Chars.length > 0
+          ? `Berdasarkan data favorit pengguna MyAnimeList, ${top3Chars.length} karakter paling populer yang diperankan ${profile.name_global} adalah ${top3Chars.map((c) => `${c.name} (${c.favorites.toLocaleString("id-ID")} favorit)`).join(", ")}. Total terdapat ${uniqueCharsMap.size} karakter yang tercatat pada MyAnimeList.`
+          : `Daftar lengkap karakter anime yang sedang tayang, akan datang, beserta karakter terpopuler yang diperankan ${profile.name_global} dapat dilihat secara lengkap pada halaman Voicing.`,
+      linkHref: "/voicing",
+      linkLabel: "Lihat Daftar Peran Karakter →",
+    },
+    {
+      question: `Berapa banyak album, single, dan lagu solo yang telah dirilis ${profile.name_global}?`,
+      answer: `Hingga saat ini tercatat sebanyak ${discography.album.length} album dan ${discography.single.length} single dengan total ${uniqueSongs.size} lagu (tidak termasuk perilisan ulang lagu single di dalam album) pada katalog diskografi ${profile.name_global}.`,
+      linkHref: "/discography",
+      linkLabel: "Lihat Diskografi & Riwayat LIVE →",
+    },
+    {
+      question: `Informasi apa saja yang tersedia di ${profile.name_global} Fanspage Indonesia?`,
+      answer: `Portal ini menyajikan profil dan linimasa karir ${profile.name_global}, artikel serta trivia dalam Bahasa Indonesia, analitik peran anime dan peringkat Seiyuu berbasis data MyAnimeList, serta katalog diskografi lengkap dengan kredit komposer, pengaransemen, penulis lirik, dan setlist konser LIVE.`,
+      linkHref: "/blog",
+      linkLabel: "Baca Artikel & Trivia →",
+    },
+  ];
+
   // Structured Data (JSON-LD)
   const jsonLd = {
     "@context": "https://schema.org",
@@ -114,6 +173,17 @@ export default async function ProfilePage() {
           name: a.name,
         })),
         sameAs: data.official_links.map((l) => l.url),
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: faqItems.map((item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        })),
       },
     ],
   };
@@ -320,6 +390,40 @@ export default async function ProfilePage() {
                 Kunjungi Portal
               </a>
             </div>
+          ))}
+        </div>
+      </section>
+
+      {/* SECTION 5: FAQ */}
+      <section>
+        <h2 className="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-6 border-b pb-2">
+          Pertanyaan Umum (FAQ)
+        </h2>
+        <div className="space-y-3">
+          {faqItems.map((item, idx) => (
+            <details
+              key={idx}
+              open={idx === 0}
+              className="group bg-white rounded-xl shadow-sm border border-gray-100 p-5"
+            >
+              <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-gray-800 text-sm md:text-base">
+                <span>{item.question}</span>
+                <span className="text-blue-600 transition-transform group-open:rotate-180 flex-shrink-0">
+                  ▼
+                </span>
+              </summary>
+              <div className="mt-3 pt-3 border-t border-gray-100 text-sm text-gray-600 leading-relaxed space-y-2">
+                <p>{item.answer}</p>
+                {item.linkHref && item.linkLabel && (
+                  <Link
+                    href={item.linkHref}
+                    className="inline-block text-blue-600 hover:text-blue-800 font-semibold text-xs"
+                  >
+                    {item.linkLabel}
+                  </Link>
+                )}
+              </div>
+            </details>
           ))}
         </div>
       </section>

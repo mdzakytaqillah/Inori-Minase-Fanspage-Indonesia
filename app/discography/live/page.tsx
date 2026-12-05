@@ -280,9 +280,9 @@ export default function LiveHistoryPage() {
       {/* HEADER */}
       <div className="flex flex-col md:flex-row justify-between items-start md:items-end border-b pb-4 mb-8 gap-4">
         <div>
-          <h2 className="text-2xl font-bold text-gray-800 dark:text-gray-100">
-            Live History
-          </h2>
+          <h1 className="text-2xl font-bold text-gray-800 dark:text-gray-100">
+            Riwayat LIVE Concerts
+          </h1>
           <p className="text-sm text-gray-500">
             Daftar lengkap riwayat konser dan pertunjukan Live{" "}
             {profile.name_global}.

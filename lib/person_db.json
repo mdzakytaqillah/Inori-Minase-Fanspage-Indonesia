@@ -1,34 +1,48 @@
 {
   "mal_id": 11297,
   "name": "Minase Inori",
-  "image_url": "https://cdn.myanimelist.net/images/voiceactors/2/74704.jpg",
-  "favorites": 25716,
+  "image_url": "https://cdn.myanimelist.net/images/voiceactors/3/92548.jpg",
+  "favorites": 25911,
   "voices": [
     {
       "anime": {
         "mal_id": 57584,
         "title": "Kage no Jitsuryokusha ni Naritakute! Movie: Zankyou-hen",
-        "image_url": "https://cdn.myanimelist.net/r/84x124/images/anime/1797/156362.jpg?s=faa78dbd693a6ecff7e2f1ed804e2cc6"
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/anime/1068/161422.jpg?s=257c52e3b8c61f014ea9e337776452f8"
       },
       "character": {
         "mal_id": 194179,
         "name": "Beta",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/12/483022.jpg?s=c1d4738a9a77aba7fde64627ad62d62a",
-        "favorites": 444
+        "favorites": 462
       },
       "role": "Supporting"
     },
     {
       "anime": {
+        "mal_id": 63970,
+        "title": "Pen to Wappa to Jijitsukon",
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/anime/1530/161268.jpg?s=e84e742ecf47b3338392de071e4b3981"
+      },
+      "character": {
+        "mal_id": 302714,
+        "name": "Kuchinashi Tsugumi",
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/2/643661.jpg?s=f4506855ec4c5e40a34ba0c11471bd96",
+        "favorites": 2
+      },
+      "role": "Main"
+    },
+    {
+      "anime": {
         "mal_id": 62582,
         "title": "Seishun Buta Yarou wa Dear Friend no Yume wo Minai",
-        "image_url": "https://cdn.myanimelist.net/r/84x124/images/anime/1073/158510.jpg?s=9d687f9a09144ad100a0c95a0fb7c3cc"
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/anime/1286/159781.jpg?s=96a64bf8379c8550bd49492b0e1310cd"
       },
       "character": {
         "mal_id": 149616,
         "name": "Makinohara Shouko",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/11/598437.jpg?s=c590ed7aed2544754b35bb718cf7a2e6",
-        "favorites": 1279
+        "favorites": 1342
       },
       "role": "Supporting"
     },
@@ -36,13 +50,13 @@
       "anime": {
         "mal_id": 58518,
         "title": "Sasaki to Pii-chan Season 2",
-        "image_url": "https://cdn.myanimelist.net/r/84x124/images/anime/1402/158487.jpg?s=1a97cd44e98def0c2671630a4e6eda2c"
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/anime/1655/159979.jpg?s=1d3f8d7b4dd8657e2d2b863801a5ea7d"
       },
       "character": {
         "mal_id": 237659,
         "name": "Magical Pink",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/2/528416.jpg?s=f321def95420e6edb1a21aefb6611896",
-        "favorites": 2
+        "favorites": 3
       },
       "role": "Supporting"
     },
@@ -56,7 +70,21 @@
         "mal_id": 291058,
         "name": "Ran Houshun",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/7/623838.jpg?s=8fe281a85c8c4e02dc116df367725fa5",
-        "favorites": 0
+        "favorites": 1
+      },
+      "role": "Supporting"
+    },
+    {
+      "anime": {
+        "mal_id": 61483,
+        "title": "Tenmaku no Jaadugar",
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/anime/1098/158891.jpg?s=e6e7b544c7b284be866b5896f9ab2f16"
+      },
+      "character": {
+        "mal_id": 301456,
+        "name": "Khulan",
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/4/641651.jpg?s=3f833cc1a3bcc436813aa8481fe3a875",
+        "favorites": 1
       },
       "role": "Supporting"
     },
@@ -70,7 +98,7 @@
         "mal_id": 280489,
         "name": "Sekiryuu Hikaru",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/5/637794.jpg?s=e3b3a26bf9708a161989afcc58b83e21",
-        "favorites": 1
+        "favorites": 16
       },
       "role": "Supporting"
     },
@@ -83,8 +111,8 @@
       "character": {
         "mal_id": 295620,
         "name": "Chiharu",
-        "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/631526.jpg?s=769f6905802ce1564a9d151cf10011fb",
-        "favorites": 0
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/6/645270.jpg?s=efdb8ee9e7e5e9e16af2d8a35f757577",
+        "favorites": 2
       },
       "role": "Supporting"
     },
@@ -112,7 +140,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Supporting"
     },
@@ -124,9 +152,23 @@
       },
       "character": {
         "mal_id": 243471,
-        "name": "Rozzo Maribel",
+        "name": "Rozzo Mariabel",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/10/560025.jpg?s=0c80b9d2fff305e91b30dadde44a6496",
         "favorites": 5
+      },
+      "role": "Supporting"
+    },
+    {
+      "anime": {
+        "mal_id": 59970,
+        "title": "Tensei shitara Slime Datta Ken 4th Season",
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/anime/1695/156389.jpg?s=3bec35803aa541231eefb01fae61f0a7"
+      },
+      "character": {
+        "mal_id": 301006,
+        "name": "Rozzo Maria",
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/8/640763.jpg?s=ccc351b7c5325bcb1416f0512760f168",
+        "favorites": 0
       },
       "role": "Supporting"
     },
@@ -140,7 +182,7 @@
         "mal_id": 283165,
         "name": "Kinko",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/8/631355.jpg?s=deaef9990add7f5355aaaafb500e21fe",
-        "favorites": 22
+        "favorites": 23
       },
       "role": "Supporting"
     },
@@ -168,7 +210,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Supporting"
     },
@@ -182,7 +224,7 @@
         "mal_id": 194179,
         "name": "Beta",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/12/483022.jpg?s=c1d4738a9a77aba7fde64627ad62d62a",
-        "favorites": 444
+        "favorites": 462
       },
       "role": "Supporting"
     },
@@ -196,7 +238,7 @@
         "mal_id": 161471,
         "name": "Nakano Itsuki",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/5/437010.jpg?s=c7c02c4610d4df983a26a91ccc8edc65",
-        "favorites": 7878
+        "favorites": 8175
       },
       "role": "Main"
     },
@@ -210,7 +252,7 @@
         "mal_id": 203272,
         "name": "Nezha",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/11/458096.jpg?s=8c119c2d530785329907960be8be48ea",
-        "favorites": 6
+        "favorites": 9
       },
       "role": "Supporting"
     },
@@ -224,7 +266,7 @@
         "mal_id": 268141,
         "name": "Howard Stella",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/12/588145.jpg?s=0581eaa9695a2f13bb458ed347ede986",
-        "favorites": 20
+        "favorites": 19
       },
       "role": "Supporting"
     },
@@ -238,21 +280,7 @@
         "mal_id": 149616,
         "name": "Makinohara Shouko",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/11/598437.jpg?s=c590ed7aed2544754b35bb718cf7a2e6",
-        "favorites": 1279
-      },
-      "role": "Supporting"
-    },
-    {
-      "anime": {
-        "mal_id": 61840,
-        "title": "Yuanshen: Chen Jian Xing Lu",
-        "image_url": "https://cdn.myanimelist.net/r/84x124/images/anime/1150/150547.jpg?s=a7311cb3f13eaabfc68742935859fca1"
-      },
-      "character": {
-        "mal_id": 248828,
-        "name": "de Fontaine Furina",
-        "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/4/549296.jpg?s=7d75cd282d64db9c0724ac68c8830c0a",
-        "favorites": 387
+        "favorites": 1342
       },
       "role": "Supporting"
     },
@@ -266,7 +294,7 @@
         "mal_id": 150916,
         "name": "Aharen Reina",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/7/370529.jpg?s=7d058ea329f9485c207ab8e65b854857",
-        "favorites": 684
+        "favorites": 690
       },
       "role": "Main"
     },
@@ -294,7 +322,7 @@
         "mal_id": 255841,
         "name": "Lucky Cyan",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/5/627298.jpg?s=1aa17323e939a3bd2e6b042ad897dff9",
-        "favorites": 257
+        "favorites": 265
       },
       "role": "Main"
     },
@@ -336,7 +364,7 @@
         "mal_id": 258873,
         "name": "Chica",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/12/570300.jpg?s=4c867a4e443f75b42f370129ddf4d827",
-        "favorites": 1
+        "favorites": 0
       },
       "role": "Main"
     },
@@ -350,7 +378,7 @@
         "mal_id": 161471,
         "name": "Nakano Itsuki",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/5/437010.jpg?s=c7c02c4610d4df983a26a91ccc8edc65",
-        "favorites": 7878
+        "favorites": 8175
       },
       "role": "Main"
     },
@@ -364,7 +392,7 @@
         "mal_id": 93273,
         "name": "Hestia",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/285883.jpg?s=ac2462a197c166e93f1be075e2f83986",
-        "favorites": 3760
+        "favorites": 3763
       },
       "role": "Main"
     },
@@ -378,7 +406,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Supporting"
     },
@@ -392,7 +420,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Supporting"
     },
@@ -406,7 +434,21 @@
         "mal_id": 233059,
         "name": "Noichigo Kaju",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/556694.jpg?s=a6d0e3c9e4dfca03c787c39afaa30654",
-        "favorites": 14
+        "favorites": 12
+      },
+      "role": "Main"
+    },
+    {
+      "anime": {
+        "mal_id": 62576,
+        "title": "Tu Bian Yingxiong X Character Concept Movie",
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/anime/1703/159139.jpg?s=57423e810d05f236937084d9f3e6dafe"
+      },
+      "character": {
+        "mal_id": 255841,
+        "name": "Lucky Cyan",
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/5/627298.jpg?s=1aa17323e939a3bd2e6b042ad897dff9",
+        "favorites": 265
       },
       "role": "Main"
     },
@@ -421,6 +463,20 @@
         "name": "Charlotte",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/5/555937.jpg?s=2a61d62d1ace80f2330bb927da433219",
         "favorites": 1
+      },
+      "role": "Supporting"
+    },
+    {
+      "anime": {
+        "mal_id": 65004,
+        "title": "Yuanshen: Donghua Duanpian",
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/anime/1771/160079.jpg?s=4aca9e4d05421eb8e35801f512980dba"
+      },
+      "character": {
+        "mal_id": 248828,
+        "name": "de Fontaine Furina",
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/4/549296.jpg?s=7d75cd282d64db9c0724ac68c8830c0a",
+        "favorites": 435
       },
       "role": "Supporting"
     },
@@ -460,7 +516,7 @@
       },
       "character": {
         "mal_id": 243471,
-        "name": "Rozzo Maribel",
+        "name": "Rozzo Mariabel",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/10/560025.jpg?s=0c80b9d2fff305e91b30dadde44a6496",
         "favorites": 5
       },
@@ -490,7 +546,7 @@
         "mal_id": 237659,
         "name": "Magical Pink",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/2/528416.jpg?s=f321def95420e6edb1a21aefb6611896",
-        "favorites": 2
+        "favorites": 3
       },
       "role": "Supporting"
     },
@@ -518,7 +574,7 @@
         "mal_id": 149616,
         "name": "Makinohara Shouko",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/11/598437.jpg?s=c590ed7aed2544754b35bb718cf7a2e6",
-        "favorites": 1279
+        "favorites": 1342
       },
       "role": "Supporting"
     },
@@ -532,7 +588,7 @@
         "mal_id": 194179,
         "name": "Beta",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/12/483022.jpg?s=c1d4738a9a77aba7fde64627ad62d62a",
-        "favorites": 444
+        "favorites": 462
       },
       "role": "Supporting"
     },
@@ -560,7 +616,7 @@
         "mal_id": 171845,
         "name": "Sakimiya Misaki",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/3/493506.jpg?s=50d9231ed801a67c9ece6d9dfe2d6182",
-        "favorites": 150
+        "favorites": 148
       },
       "role": "Main"
     },
@@ -588,7 +644,7 @@
         "mal_id": 194179,
         "name": "Beta",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/12/483022.jpg?s=c1d4738a9a77aba7fde64627ad62d62a",
-        "favorites": 444
+        "favorites": 462
       },
       "role": "Supporting"
     },
@@ -602,7 +658,7 @@
         "mal_id": 194179,
         "name": "Beta",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/12/483022.jpg?s=c1d4738a9a77aba7fde64627ad62d62a",
-        "favorites": 444
+        "favorites": 462
       },
       "role": "Main"
     },
@@ -616,7 +672,7 @@
         "mal_id": 173161,
         "name": "Leonica",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/8/519209.jpg?s=640c0dee68fd260827e7b3e422df3b1b",
-        "favorites": 27
+        "favorites": 28
       },
       "role": "Supporting"
     },
@@ -630,7 +686,7 @@
         "mal_id": 161471,
         "name": "Nakano Itsuki",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/5/437010.jpg?s=c7c02c4610d4df983a26a91ccc8edc65",
-        "favorites": 7878
+        "favorites": 8175
       },
       "role": "Main"
     },
@@ -686,7 +742,7 @@
         "mal_id": 99233,
         "name": "Koiwai Yoshino",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/4/261549.jpg?s=332b081501ac33f93b07aac4ec9703f9",
-        "favorites": 596
+        "favorites": 594
       },
       "role": "Main"
     },
@@ -700,7 +756,21 @@
         "mal_id": 248828,
         "name": "de Fontaine Furina",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/4/549296.jpg?s=7d75cd282d64db9c0724ac68c8830c0a",
-        "favorites": 387
+        "favorites": 435
+      },
+      "role": "Supporting"
+    },
+    {
+      "anime": {
+        "mal_id": 53129,
+        "title": "Seishun Buta Yarou wa Odekake Sister no Yume wo Minai",
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/anime/1540/134808.jpg?s=bd3c61d589979780f7eece591f8a0303"
+      },
+      "character": {
+        "mal_id": 149616,
+        "name": "Makinohara Shouko",
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/11/598437.jpg?s=c590ed7aed2544754b35bb718cf7a2e6",
+        "favorites": 1342
       },
       "role": "Supporting"
     },
@@ -714,7 +784,7 @@
         "mal_id": 171845,
         "name": "Sakimiya Misaki",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/3/493506.jpg?s=50d9231ed801a67c9ece6d9dfe2d6182",
-        "favorites": 150
+        "favorites": 148
       },
       "role": "Main"
     },
@@ -742,7 +812,7 @@
         "mal_id": 181418,
         "name": "Kinoshita Akane",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/6/489090.jpg?s=b6069f31dec1cc20ab7f8eb1f219fb73",
-        "favorites": 687
+        "favorites": 703
       },
       "role": "Main"
     },
@@ -756,7 +826,7 @@
         "mal_id": 198027,
         "name": "Orion Altina",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/12/464316.jpg?s=e7edee75608eacd7723b463c52c88ffd",
-        "favorites": 46
+        "favorites": 49
       },
       "role": "Supporting"
     },
@@ -770,7 +840,7 @@
         "mal_id": 93273,
         "name": "Hestia",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/285883.jpg?s=ac2462a197c166e93f1be075e2f83986",
-        "favorites": 3760
+        "favorites": 3763
       },
       "role": "Supporting"
     },
@@ -798,7 +868,7 @@
         "mal_id": 194179,
         "name": "Beta",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/12/483022.jpg?s=c1d4738a9a77aba7fde64627ad62d62a",
-        "favorites": 444
+        "favorites": 462
       },
       "role": "Main"
     },
@@ -840,7 +910,7 @@
         "mal_id": 194179,
         "name": "Beta",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/12/483022.jpg?s=c1d4738a9a77aba7fde64627ad62d62a",
-        "favorites": 444
+        "favorites": 462
       },
       "role": "Supporting"
     },
@@ -882,7 +952,7 @@
         "mal_id": 93273,
         "name": "Hestia",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/285883.jpg?s=ac2462a197c166e93f1be075e2f83986",
-        "favorites": 3760
+        "favorites": 3763
       },
       "role": "Main"
     },
@@ -896,7 +966,7 @@
         "mal_id": 93273,
         "name": "Hestia",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/285883.jpg?s=ac2462a197c166e93f1be075e2f83986",
-        "favorites": 3760
+        "favorites": 3763
       },
       "role": "Main"
     },
@@ -910,7 +980,7 @@
         "mal_id": 151720,
         "name": "Prushka",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/13/471437.jpg?s=6673b0ef27695455da7ef68e25e896ef",
-        "favorites": 409
+        "favorites": 420
       },
       "role": "Supporting"
     },
@@ -938,7 +1008,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Supporting"
     },
@@ -966,7 +1036,7 @@
         "mal_id": 161471,
         "name": "Nakano Itsuki",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/5/437010.jpg?s=c7c02c4610d4df983a26a91ccc8edc65",
-        "favorites": 7878
+        "favorites": 8175
       },
       "role": "Main"
     },
@@ -980,7 +1050,7 @@
         "mal_id": 201308,
         "name": "Suzumi Hiyori",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/7/452513.jpg?s=5706855dc24ac1012ccb39c8886169d6",
-        "favorites": 80
+        "favorites": 78
       },
       "role": "Main"
     },
@@ -994,7 +1064,7 @@
         "mal_id": 150916,
         "name": "Aharen Reina",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/7/370529.jpg?s=7d058ea329f9485c207ab8e65b854857",
-        "favorites": 684
+        "favorites": 690
       },
       "role": "Main"
     },
@@ -1036,7 +1106,7 @@
         "mal_id": 201308,
         "name": "Suzumi Hiyori",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/7/452513.jpg?s=5706855dc24ac1012ccb39c8886169d6",
-        "favorites": 80
+        "favorites": 78
       },
       "role": "Main"
     },
@@ -1050,7 +1120,7 @@
         "mal_id": 150916,
         "name": "Aharen Reina",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/7/370529.jpg?s=7d058ea329f9485c207ab8e65b854857",
-        "favorites": 684
+        "favorites": 690
       },
       "role": "Main"
     },
@@ -1064,7 +1134,7 @@
         "mal_id": 138393,
         "name": "Jeanne",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/15/444730.jpg?s=f36ba7b9163a058dc62ede2fae4307d2",
-        "favorites": 2022
+        "favorites": 2057
       },
       "role": "Supporting"
     },
@@ -1092,7 +1162,7 @@
         "mal_id": 205572,
         "name": "Kasumi",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/2/463448.jpg?s=7bc671fee3a2fd7d766986206773af09",
-        "favorites": 11
+        "favorites": 12
       },
       "role": "Supporting"
     },
@@ -1106,7 +1176,7 @@
         "mal_id": 160419,
         "name": "Elfrieden Liscia",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/2/432422.jpg?s=ce2f5e8eebde40022ef59c2838274c1a",
-        "favorites": 410
+        "favorites": 414
       },
       "role": "Main"
     },
@@ -1120,7 +1190,7 @@
         "mal_id": 138393,
         "name": "Jeanne",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/15/444730.jpg?s=f36ba7b9163a058dc62ede2fae4307d2",
-        "favorites": 2022
+        "favorites": 2057
       },
       "role": "Supporting"
     },
@@ -1134,7 +1204,7 @@
         "mal_id": 138393,
         "name": "Jeanne",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/15/444730.jpg?s=f36ba7b9163a058dc62ede2fae4307d2",
-        "favorites": 2022
+        "favorites": 2057
       },
       "role": "Supporting"
     },
@@ -1148,7 +1218,7 @@
         "mal_id": 148705,
         "name": "El-Melloi Archisorte Reines",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/2/384227.jpg?s=c4c2d5ccfd464ca27f7c5e62bdfe3e94",
-        "favorites": 212
+        "favorites": 210
       },
       "role": "Main"
     },
@@ -1260,7 +1330,7 @@
         "mal_id": 160419,
         "name": "Elfrieden Liscia",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/2/432422.jpg?s=ce2f5e8eebde40022ef59c2838274c1a",
-        "favorites": 410
+        "favorites": 414
       },
       "role": "Main"
     },
@@ -1288,7 +1358,7 @@
         "mal_id": 138393,
         "name": "Jeanne",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/15/444730.jpg?s=f36ba7b9163a058dc62ede2fae4307d2",
-        "favorites": 2022
+        "favorites": 2057
       },
       "role": "Supporting"
     },
@@ -1330,7 +1400,7 @@
         "mal_id": 93273,
         "name": "Hestia",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/285883.jpg?s=ac2462a197c166e93f1be075e2f83986",
-        "favorites": 3760
+        "favorites": 3763
       },
       "role": "Main"
     },
@@ -1344,7 +1414,7 @@
         "mal_id": 187165,
         "name": "Shida Kuroha",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/13/434565.jpg?s=395c983a5b3d4939d367f150bbb61759",
-        "favorites": 376
+        "favorites": 374
       },
       "role": "Main"
     },
@@ -1386,7 +1456,7 @@
         "mal_id": 161471,
         "name": "Nakano Itsuki",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/5/437010.jpg?s=c7c02c4610d4df983a26a91ccc8edc65",
-        "favorites": 7878
+        "favorites": 8175
       },
       "role": "Main"
     },
@@ -1400,7 +1470,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Supporting"
     },
@@ -1414,7 +1484,7 @@
         "mal_id": 94941,
         "name": "Kafuu Chino",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/244251.jpg?s=bb39cac0cd04ea627f6eef347e77a2f9",
-        "favorites": 2223
+        "favorites": 2231
       },
       "role": "Main"
     },
@@ -1456,7 +1526,7 @@
         "mal_id": 144908,
         "name": "Kaymin Aurora Suya Rhys",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/4/357875.jpg?s=d5b8c76f74d628ad008c8c40b615b24b",
-        "favorites": 1582
+        "favorites": 1613
       },
       "role": "Main"
     },
@@ -1470,7 +1540,7 @@
         "mal_id": 182752,
         "name": "Debi Akuma",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/10/410195.jpg?s=14dc717d43a50c1ce505cea2c44c5b09",
-        "favorites": 144
+        "favorites": 146
       },
       "role": "Supporting"
     },
@@ -1484,7 +1554,7 @@
         "mal_id": 93273,
         "name": "Hestia",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/285883.jpg?s=ac2462a197c166e93f1be075e2f83986",
-        "favorites": 3760
+        "favorites": 3763
       },
       "role": "Main"
     },
@@ -1540,7 +1610,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Supporting"
     },
@@ -1624,7 +1694,7 @@
         "mal_id": 248828,
         "name": "de Fontaine Furina",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/4/549296.jpg?s=7d75cd282d64db9c0724ac68c8830c0a",
-        "favorites": 387
+        "favorites": 435
       },
       "role": "Main"
     },
@@ -1638,7 +1708,7 @@
         "mal_id": 93273,
         "name": "Hestia",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/285883.jpg?s=ac2462a197c166e93f1be075e2f83986",
-        "favorites": 3760
+        "favorites": 3763
       },
       "role": "Main"
     },
@@ -1652,7 +1722,7 @@
         "mal_id": 151720,
         "name": "Prushka",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/13/471437.jpg?s=6673b0ef27695455da7ef68e25e896ef",
-        "favorites": 409
+        "favorites": 420
       },
       "role": "Supporting"
     },
@@ -1666,7 +1736,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Supporting"
     },
@@ -1680,7 +1750,7 @@
         "mal_id": 201308,
         "name": "Suzumi Hiyori",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/7/452513.jpg?s=5706855dc24ac1012ccb39c8886169d6",
-        "favorites": 80
+        "favorites": 78
       },
       "role": "Main"
     },
@@ -1694,7 +1764,7 @@
         "mal_id": 146031,
         "name": "Somali",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/7/316315.jpg?s=7e58c477e700329e3e9e11cab87f355b",
-        "favorites": 420
+        "favorites": 418
       },
       "role": "Main"
     },
@@ -1708,7 +1778,7 @@
         "mal_id": 129793,
         "name": "Malus Dienheim Carol",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/12/331662.jpg?s=027e2783a22a1ea94f04b35d25abd812",
-        "favorites": 82
+        "favorites": 86
       },
       "role": "Supporting"
     },
@@ -1722,7 +1792,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Supporting"
     },
@@ -1750,7 +1820,7 @@
         "mal_id": 105177,
         "name": "Noel",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/14/261605.jpg?s=f132be10921a8d00718525a708dd8865",
-        "favorites": 435
+        "favorites": 432
       },
       "role": "Main"
     },
@@ -1806,7 +1876,7 @@
         "mal_id": 94941,
         "name": "Kafuu Chino",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/244251.jpg?s=bb39cac0cd04ea627f6eef347e77a2f9",
-        "favorites": 2223
+        "favorites": 2231
       },
       "role": "Main"
     },
@@ -1820,7 +1890,7 @@
         "mal_id": 203272,
         "name": "Nezha",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/11/458096.jpg?s=8c119c2d530785329907960be8be48ea",
-        "favorites": 6
+        "favorites": 9
       },
       "role": "Supporting"
     },
@@ -1834,7 +1904,7 @@
         "mal_id": 93273,
         "name": "Hestia",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/285883.jpg?s=ac2462a197c166e93f1be075e2f83986",
-        "favorites": 3760
+        "favorites": 3763
       },
       "role": "Main"
     },
@@ -1848,7 +1918,7 @@
         "mal_id": 129793,
         "name": "Malus Dienheim Carol",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/12/331662.jpg?s=027e2783a22a1ea94f04b35d25abd812",
-        "favorites": 82
+        "favorites": 86
       },
       "role": "Supporting"
     },
@@ -1862,7 +1932,7 @@
         "mal_id": 148705,
         "name": "El-Melloi Archisorte Reines",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/2/384227.jpg?s=c4c2d5ccfd464ca27f7c5e62bdfe3e94",
-        "favorites": 212
+        "favorites": 210
       },
       "role": "Main"
     },
@@ -1890,7 +1960,7 @@
         "mal_id": 93273,
         "name": "Hestia",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/285883.jpg?s=ac2462a197c166e93f1be075e2f83986",
-        "favorites": 3760
+        "favorites": 3763
       },
       "role": "Main"
     },
@@ -1904,7 +1974,7 @@
         "mal_id": 154215,
         "name": "Spring Aries",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/374219.jpg?s=f5b6a2e5b533acb9a5d32426c5df9a9b",
-        "favorites": 193
+        "favorites": 194
       },
       "role": "Main"
     },
@@ -1932,7 +2002,7 @@
         "mal_id": 149616,
         "name": "Makinohara Shouko",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/11/598437.jpg?s=c590ed7aed2544754b35bb718cf7a2e6",
-        "favorites": 1279
+        "favorites": 1342
       },
       "role": "Main"
     },
@@ -1960,7 +2030,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Supporting"
     },
@@ -1988,7 +2058,7 @@
         "mal_id": 151493,
         "name": "Kirahoshi Ciel",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/13/496103.jpg?s=8c9d3f3b82042ed0cc7229bbf59090e0",
-        "favorites": 26
+        "favorites": 28
       },
       "role": "Main"
     },
@@ -2002,7 +2072,7 @@
         "mal_id": 93273,
         "name": "Hestia",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/285883.jpg?s=ac2462a197c166e93f1be075e2f83986",
-        "favorites": 3760
+        "favorites": 3763
       },
       "role": "Main"
     },
@@ -2030,7 +2100,7 @@
         "mal_id": 151720,
         "name": "Prushka",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/13/471437.jpg?s=6673b0ef27695455da7ef68e25e896ef",
-        "favorites": 409
+        "favorites": 420
       },
       "role": "Supporting"
     },
@@ -2044,7 +2114,7 @@
         "mal_id": 165160,
         "name": "Endust Meiza",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/3/364777.jpg?s=8eec41fa5cbd91eafd7326c003cb0988",
-        "favorites": 64
+        "favorites": 65
       },
       "role": "Main"
     },
@@ -2058,7 +2128,7 @@
         "mal_id": 161471,
         "name": "Nakano Itsuki",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/5/437010.jpg?s=c7c02c4610d4df983a26a91ccc8edc65",
-        "favorites": 7878
+        "favorites": 8175
       },
       "role": "Main"
     },
@@ -2086,7 +2156,7 @@
         "mal_id": 148705,
         "name": "El-Melloi Archisorte Reines",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/2/384227.jpg?s=c4c2d5ccfd464ca27f7c5e62bdfe3e94",
-        "favorites": 212
+        "favorites": 210
       },
       "role": "Supporting"
     },
@@ -2100,7 +2170,7 @@
         "mal_id": 5628,
         "name": "Kido Saori",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/2/291537.jpg?s=02a852336ffe4c77d8f6afd2575ae435",
-        "favorites": 70
+        "favorites": 71
       },
       "role": "Main"
     },
@@ -2128,7 +2198,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Supporting"
     },
@@ -2142,7 +2212,7 @@
         "mal_id": 151493,
         "name": "Kirahoshi Ciel",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/13/496103.jpg?s=8c9d3f3b82042ed0cc7229bbf59090e0",
-        "favorites": 26
+        "favorites": 28
       },
       "role": "Supporting"
     },
@@ -2184,7 +2254,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Supporting"
     },
@@ -2198,7 +2268,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Main"
     },
@@ -2212,7 +2282,7 @@
         "mal_id": 149616,
         "name": "Makinohara Shouko",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/11/598437.jpg?s=c590ed7aed2544754b35bb718cf7a2e6",
-        "favorites": 1279
+        "favorites": 1342
       },
       "role": "Supporting"
     },
@@ -2226,7 +2296,7 @@
         "mal_id": 162636,
         "name": "Hibajiri Hidomi",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/371288.jpg?s=3e48234885ca16f70251141fa6de1115",
-        "favorites": 88
+        "favorites": 92
       },
       "role": "Main"
     },
@@ -2254,7 +2324,7 @@
         "mal_id": 99233,
         "name": "Koiwai Yoshino",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/4/261549.jpg?s=332b081501ac33f93b07aac4ec9703f9",
-        "favorites": 596
+        "favorites": 594
       },
       "role": "Main"
     },
@@ -2366,7 +2436,7 @@
         "mal_id": 152608,
         "name": "Tsubakuro Yume",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/4/339689.jpg?s=9b041ff778bcd32152c2e77020b89417",
-        "favorites": 51
+        "favorites": 49
       },
       "role": "Supporting"
     },
@@ -2380,7 +2450,7 @@
         "mal_id": 151493,
         "name": "Kirahoshi Ciel",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/13/496103.jpg?s=8c9d3f3b82042ed0cc7229bbf59090e0",
-        "favorites": 26
+        "favorites": 28
       },
       "role": "Main"
     },
@@ -2394,7 +2464,7 @@
         "mal_id": 151493,
         "name": "Kirahoshi Ciel",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/13/496103.jpg?s=8c9d3f3b82042ed0cc7229bbf59090e0",
-        "favorites": 26
+        "favorites": 28
       },
       "role": "Supporting"
     },
@@ -2464,7 +2534,7 @@
         "mal_id": 152608,
         "name": "Tsubakuro Yume",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/4/339689.jpg?s=9b041ff778bcd32152c2e77020b89417",
-        "favorites": 51
+        "favorites": 49
       },
       "role": "Supporting"
     },
@@ -2478,7 +2548,7 @@
         "mal_id": 157147,
         "name": "Tamaki Mari",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/14/358826.jpg?s=4a70c6e973bf4fdf1210c6de2bfe4fac",
-        "favorites": 386
+        "favorites": 388
       },
       "role": "Main"
     },
@@ -2492,7 +2562,7 @@
         "mal_id": 94941,
         "name": "Kafuu Chino",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/244251.jpg?s=bb39cac0cd04ea627f6eef347e77a2f9",
-        "favorites": 2223
+        "favorites": 2231
       },
       "role": "Main"
     },
@@ -2506,7 +2576,7 @@
         "mal_id": 151493,
         "name": "Kirahoshi Ciel",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/13/496103.jpg?s=8c9d3f3b82042ed0cc7229bbf59090e0",
-        "favorites": 26
+        "favorites": 28
       },
       "role": "Main"
     },
@@ -2548,7 +2618,7 @@
         "mal_id": 154098,
         "name": "Chito",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/5/341027.jpg?s=5aa37620542b17429e8ce4de788069c1",
-        "favorites": 2127
+        "favorites": 2206
       },
       "role": "Main"
     },
@@ -2562,7 +2632,7 @@
         "mal_id": 154098,
         "name": "Chito",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/5/341027.jpg?s=5aa37620542b17429e8ce4de788069c1",
-        "favorites": 2127
+        "favorites": 2206
       },
       "role": "Main"
     },
@@ -2590,7 +2660,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Main"
     },
@@ -2618,7 +2688,7 @@
         "mal_id": 139270,
         "name": "Takano Chizuru",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/3/328821.jpg?s=d144074b7307eed77164961fcbf32a10",
-        "favorites": 230
+        "favorites": 229
       },
       "role": "Main"
     },
@@ -2674,7 +2744,7 @@
         "mal_id": 93273,
         "name": "Hestia",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/285883.jpg?s=ac2462a197c166e93f1be075e2f83986",
-        "favorites": 3760
+        "favorites": 3763
       },
       "role": "Supporting"
     },
@@ -2758,7 +2828,21 @@
         "mal_id": 151493,
         "name": "Kirahoshi Ciel",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/13/496103.jpg?s=8c9d3f3b82042ed0cc7229bbf59090e0",
-        "favorites": 26
+        "favorites": 28
+      },
+      "role": "Main"
+    },
+    {
+      "anime": {
+        "mal_id": 34818,
+        "title": "Sakura Internet",
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/anime/1023/155075.jpg?s=c4ec4ad1e40d9364bb462016209bc50b"
+      },
+      "character": {
+        "mal_id": 291486,
+        "name": "Hamada Saori",
+        "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/15/624439.jpg?s=e6089fd5c0e81960fb57e58441ea3653",
+        "favorites": 0
       },
       "role": "Main"
     },
@@ -2800,7 +2884,7 @@
         "mal_id": 148397,
         "name": "Sugarbell Chisaki Tapris",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/2/322390.jpg?s=2969dcd9ea425a55cb9c3e73fe654dcf",
-        "favorites": 79
+        "favorites": 78
       },
       "role": "Supporting"
     },
@@ -2814,7 +2898,7 @@
         "mal_id": 99233,
         "name": "Koiwai Yoshino",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/4/261549.jpg?s=332b081501ac33f93b07aac4ec9703f9",
-        "favorites": 596
+        "favorites": 594
       },
       "role": "Supporting"
     },
@@ -2828,7 +2912,7 @@
         "mal_id": 93273,
         "name": "Hestia",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/285883.jpg?s=ac2462a197c166e93f1be075e2f83986",
-        "favorites": 3760
+        "favorites": 3763
       },
       "role": "Main"
     },
@@ -2870,7 +2954,7 @@
         "mal_id": 141959,
         "name": "Sakanagi Ayana",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/10/318840.jpg?s=d476d49cdac3431dacdbad7f67252c73",
-        "favorites": 78
+        "favorites": 77
       },
       "role": "Supporting"
     },
@@ -2954,7 +3038,7 @@
         "mal_id": 135884,
         "name": "Kitra Katjvanmaninik Chamille",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/308033.jpg?s=afaa916b1db2e550db52424fba25f18a",
-        "favorites": 238
+        "favorites": 241
       },
       "role": "Main"
     },
@@ -2968,7 +3052,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Supporting"
     },
@@ -2982,7 +3066,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Supporting"
     },
@@ -2996,7 +3080,7 @@
         "mal_id": 132324,
         "name": "Segawa Akane",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/5/302653.jpg?s=341ba5ace779c420ad805e16c2f60955",
-        "favorites": 85
+        "favorites": 82
       },
       "role": "Main"
     },
@@ -3010,7 +3094,7 @@
         "mal_id": 118763,
         "name": "Rem",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/9/311327.jpg?s=e9af7eb14677c44d18d16a55897ea6f8",
-        "favorites": 47662
+        "favorites": 48670
       },
       "role": "Supporting"
     },
@@ -3038,7 +3122,7 @@
         "mal_id": 139420,
         "name": "Sekiguchi Iori",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/6/304183.jpg?s=f47f721f097713d53fb436e9ad6fe8e0",
-        "favorites": 24
+        "favorites": 25
       },
       "role": "Main"
     },
@@ -3052,7 +3136,7 @@
         "mal_id": 127322,
         "name": "Naruse Jun",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/8/444198.jpg?s=2c9f72210d741d36d055a88546a7b693",
-        "favorites": 610
+        "favorites": 611
       },
       "role": "Main"
     },
@@ -3136,7 +3220,7 @@
         "mal_id": 129793,
         "name": "Malus Dienheim Carol",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/12/331662.jpg?s=027e2783a22a1ea94f04b35d25abd812",
-        "favorites": 82
+        "favorites": 86
       },
       "role": "Supporting"
     },
@@ -3150,7 +3234,7 @@
         "mal_id": 94941,
         "name": "Kafuu Chino",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/244251.jpg?s=bb39cac0cd04ea627f6eef347e77a2f9",
-        "favorites": 2223
+        "favorites": 2231
       },
       "role": "Main"
     },
@@ -3220,7 +3304,7 @@
         "mal_id": 127322,
         "name": "Naruse Jun",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/8/444198.jpg?s=2c9f72210d741d36d055a88546a7b693",
-        "favorites": 610
+        "favorites": 611
       },
       "role": "Main"
     },
@@ -3234,7 +3318,7 @@
         "mal_id": 105177,
         "name": "Noel",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/14/261605.jpg?s=f132be10921a8d00718525a708dd8865",
-        "favorites": 435
+        "favorites": 432
       },
       "role": "Main"
     },
@@ -3248,7 +3332,7 @@
         "mal_id": 94189,
         "name": "Takeya Yuki",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/10/298482.jpg?s=a41ce6576146a23c4a4676a0e596f293",
-        "favorites": 958
+        "favorites": 976
       },
       "role": "Main"
     },
@@ -3262,7 +3346,7 @@
         "mal_id": 110519,
         "name": "Aizawa Nagisa",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/3/275390.jpg?s=7c050172ec2684572311b2d6d4ea1443",
-        "favorites": 139
+        "favorites": 141
       },
       "role": "Main"
     },
@@ -3276,7 +3360,7 @@
         "mal_id": 129793,
         "name": "Malus Dienheim Carol",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/12/331662.jpg?s=027e2783a22a1ea94f04b35d25abd812",
-        "favorites": 82
+        "favorites": 86
       },
       "role": "Supporting"
     },
@@ -3332,7 +3416,7 @@
         "mal_id": 93273,
         "name": "Hestia",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/285883.jpg?s=ac2462a197c166e93f1be075e2f83986",
-        "favorites": 3760
+        "favorites": 3763
       },
       "role": "Main"
     },
@@ -3388,7 +3472,7 @@
         "mal_id": 148705,
         "name": "El-Melloi Archisorte Reines",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/2/384227.jpg?s=c4c2d5ccfd464ca27f7c5e62bdfe3e94",
-        "favorites": 212
+        "favorites": 210
       },
       "role": "Supporting"
     },
@@ -3416,7 +3500,7 @@
         "mal_id": 120711,
         "name": "Seto Koharu",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/6/276134.jpg?s=be22fd5b3cd184e92a9b111d365a81f7",
-        "favorites": 191
+        "favorites": 193
       },
       "role": "Supporting"
     },
@@ -3430,7 +3514,7 @@
         "mal_id": 105177,
         "name": "Noel",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/14/261605.jpg?s=f132be10921a8d00718525a708dd8865",
-        "favorites": 435
+        "favorites": 432
       },
       "role": "Main"
     },
@@ -3514,7 +3598,7 @@
         "mal_id": 94941,
         "name": "Kafuu Chino",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/244251.jpg?s=bb39cac0cd04ea627f6eef347e77a2f9",
-        "favorites": 2223
+        "favorites": 2231
       },
       "role": "Main"
     },
@@ -3612,7 +3696,7 @@
         "mal_id": 74273,
         "name": "Tanahashi Suzune",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/11/212615.jpg?s=30ab31e947ad22f6d4edb1d55e42bd84",
-        "favorites": 25
+        "favorites": 24
       },
       "role": "Main"
     },
@@ -3696,7 +3780,7 @@
         "mal_id": 94941,
         "name": "Kafuu Chino",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/16/244251.jpg?s=bb39cac0cd04ea627f6eef347e77a2f9",
-        "favorites": 2223
+        "favorites": 2231
       },
       "role": "Main"
     },
@@ -3710,7 +3794,7 @@
         "mal_id": 161471,
         "name": "Nakano Itsuki",
         "image_url": "https://cdn.myanimelist.net/r/84x124/images/characters/5/437010.jpg?s=c7c02c4610d4df983a26a91ccc8edc65",
-        "favorites": 7878
+        "favorites": 8175
       },
       "role": "Main"
     }

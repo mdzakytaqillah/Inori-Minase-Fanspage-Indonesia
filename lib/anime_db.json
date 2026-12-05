@@ -1497,6 +1497,21 @@
       }
     ]
   },
+  "34818": {
+    "mal_id": 34818,
+    "title": "Sakura Internet",
+    "status": "finished_airing",
+    "season": "winter",
+    "year": 2017,
+    "start_date": "2017-01-26",
+    "end_date": "2017-01-26",
+    "image_url": "https://cdn.myanimelist.net/images/anime/1023/155075l.webp",
+    "genres": [
+      {
+        "name": "Drama"
+      }
+    ]
+  },
   "34834": {
     "mal_id": 34834,
     "title": "Hina Logi: From Luck & Logic",
@@ -4372,6 +4387,30 @@
       }
     ]
   },
+  "53129": {
+    "mal_id": 53129,
+    "title": "Seishun Buta Yarou wa Odekake Sister no Yume wo Minai",
+    "status": "finished_airing",
+    "season": "spring",
+    "year": 2023,
+    "start_date": "2023-06-23",
+    "end_date": "2023-06-23",
+    "image_url": "https://cdn.myanimelist.net/images/anime/1540/134808l.jpg",
+    "genres": [
+      {
+        "name": "Drama"
+      },
+      {
+        "name": "Romance"
+      },
+      {
+        "name": "School"
+      },
+      {
+        "name": "Supernatural"
+      }
+    ]
+  },
   "53406": {
     "mal_id": 53406,
     "title": "Kagejitsu!",
@@ -4802,11 +4841,11 @@
     "mal_id": 57584,
     "title": "Kage no Jitsuryokusha ni Naritakute! Movie: Zankyou-hen",
     "status": "not_yet_aired",
-    "season": null,
-    "year": null,
-    "start_date": "2027",
-    "end_date": "2027",
-    "image_url": "https://cdn.myanimelist.net/images/anime/1797/156362l.webp",
+    "season": "spring",
+    "year": 2027,
+    "start_date": "2027-05",
+    "end_date": "2027-05",
+    "image_url": "https://cdn.myanimelist.net/images/anime/1068/161422l.jpg",
     "genres": [
       {
         "name": "Action"
@@ -4844,12 +4883,12 @@
   "58518": {
     "mal_id": 58518,
     "title": "Sasaki to Pii-chan Season 2",
-    "status": "not_yet_aired",
+    "status": "currently_airing",
     "season": "fall",
     "year": 2026,
-    "start_date": "2026-10",
+    "start_date": "2026-10-07",
     "end_date": null,
-    "image_url": "https://cdn.myanimelist.net/images/anime/1402/158487l.jpg",
+    "image_url": "https://cdn.myanimelist.net/images/anime/1655/159979l.jpg",
     "genres": [
       {
         "name": "Adventure"
@@ -4991,12 +5030,12 @@
   "59970": {
     "mal_id": 59970,
     "title": "Tensei shitara Slime Datta Ken 4th Season",
-    "status": "currently_airing",
+    "status": "finished_airing",
     "season": "spring",
     "year": 2026,
     "start_date": "2026-04-03",
-    "end_date": null,
-    "image_url": "https://cdn.myanimelist.net/images/anime/1695/156389l.jpg",
+    "end_date": "2026-09-25",
+    "image_url": "https://cdn.myanimelist.net/images/anime/1695/156389l.webp",
     "genres": [
       {
         "name": "Action"
@@ -5092,11 +5131,11 @@
   "61240": {
     "mal_id": 61240,
     "title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den",
-    "status": "currently_airing",
+    "status": "finished_airing",
     "season": "summer",
     "year": 2026,
     "start_date": "2026-07-12",
-    "end_date": null,
+    "end_date": "2026-09-20",
     "image_url": "https://cdn.myanimelist.net/images/anime/1958/158341l.jpg",
     "genres": [
       {
@@ -5113,13 +5152,16 @@
   "61280": {
     "mal_id": 61280,
     "title": "Kore Kaite Shine",
-    "status": "currently_airing",
+    "status": "finished_airing",
     "season": "summer",
     "year": 2026,
     "start_date": "2026-07-03",
-    "end_date": null,
+    "end_date": "2026-09-25",
     "image_url": "https://cdn.myanimelist.net/images/anime/1649/154997l.jpg",
     "genres": [
+      {
+        "name": "CGDCT"
+      },
       {
         "name": "Comedy"
       },
@@ -5134,11 +5176,11 @@
   "61316": {
     "mal_id": 61316,
     "title": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
-    "status": "currently_airing",
+    "status": "finished_airing",
     "season": "spring",
     "year": 2026,
     "start_date": "2026-04-08",
-    "end_date": null,
+    "end_date": "2026-09-30",
     "image_url": "https://cdn.myanimelist.net/images/anime/1540/155824l.jpg",
     "genres": [
       {
@@ -5158,6 +5200,24 @@
       },
       {
         "name": "Time Travel"
+      }
+    ]
+  },
+  "61483": {
+    "mal_id": 61483,
+    "title": "Tenmaku no Jaadugar",
+    "status": "finished_airing",
+    "season": "summer",
+    "year": 2026,
+    "start_date": "2026-07-04",
+    "end_date": "2026-09-12",
+    "image_url": "https://cdn.myanimelist.net/images/anime/1098/158891l.jpg",
+    "genres": [
+      {
+        "name": "Drama"
+      },
+      {
+        "name": "Historical"
       }
     ]
   },
@@ -5240,11 +5300,11 @@
   "62080": {
     "mal_id": 62080,
     "title": "Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu",
-    "status": "currently_airing",
+    "status": "finished_airing",
     "season": "summer",
     "year": 2026,
     "start_date": "2026-06-30",
-    "end_date": null,
+    "end_date": "2026-09-15",
     "image_url": "https://cdn.myanimelist.net/images/anime/1612/158373l.jpg",
     "genres": [
       {
@@ -5252,6 +5312,24 @@
       },
       {
         "name": "Romance"
+      }
+    ]
+  },
+  "62576": {
+    "mal_id": 62576,
+    "title": "Tu Bian Yingxiong X Character Concept Movie",
+    "status": "finished_airing",
+    "season": "summer",
+    "year": 2024,
+    "start_date": "2024-07-12",
+    "end_date": "2024-07-12",
+    "image_url": "https://cdn.myanimelist.net/images/anime/1703/159139l.jpg",
+    "genres": [
+      {
+        "name": "Action"
+      },
+      {
+        "name": "Super Power"
       }
     ]
   },
@@ -5263,7 +5341,7 @@
     "year": 2026,
     "start_date": "2026-10-16",
     "end_date": "2026-10-16",
-    "image_url": "https://cdn.myanimelist.net/images/anime/1073/158510l.webp",
+    "image_url": "https://cdn.myanimelist.net/images/anime/1286/159781l.jpg",
     "genres": [
       {
         "name": "Drama"
@@ -5282,12 +5360,12 @@
   "63347": {
     "mal_id": 63347,
     "title": "World Is Dancing",
-    "status": "currently_airing",
+    "status": "finished_airing",
     "season": "summer",
     "year": 2026,
     "start_date": "2026-07-02",
-    "end_date": null,
-    "image_url": "https://cdn.myanimelist.net/images/anime/1165/158709l.jpg",
+    "end_date": "2026-09-24",
+    "image_url": "https://cdn.myanimelist.net/images/anime/1165/158709l.webp",
     "genres": [
       {
         "name": "Drama"
@@ -5297,6 +5375,30 @@
       },
       {
         "name": "Performing Arts"
+      },
+      {
+        "name": "Seinen"
+      }
+    ]
+  },
+  "63970": {
+    "mal_id": 63970,
+    "title": "Pen to Wappa to Jijitsukon",
+    "status": "not_yet_aired",
+    "season": "winter",
+    "year": 2027,
+    "start_date": "2027-01-10",
+    "end_date": null,
+    "image_url": "https://cdn.myanimelist.net/images/anime/1530/161268l.jpg",
+    "genres": [
+      {
+        "name": "Comedy"
+      },
+      {
+        "name": "Detective"
+      },
+      {
+        "name": "Mystery"
       },
       {
         "name": "Seinen"
@@ -5346,6 +5448,30 @@
       },
       {
         "name": "Romance"
+      }
+    ]
+  },
+  "65004": {
+    "mal_id": 65004,
+    "title": "Yuanshen: Donghua Duanpian",
+    "status": "currently_airing",
+    "season": "spring",
+    "year": 2024,
+    "start_date": "2024-04-17",
+    "end_date": null,
+    "image_url": "https://cdn.myanimelist.net/images/anime/1771/160079l.jpg",
+    "genres": [
+      {
+        "name": "Action"
+      },
+      {
+        "name": "Drama"
+      },
+      {
+        "name": "Fantasy"
+      },
+      {
+        "name": "Isekai"
       }
     ]
   }
