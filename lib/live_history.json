@@ -1,5 +1,64 @@
 [
   {
+    "name": "Inori Minase LIVE TOUR snow globe factory",
+    "live": [
+      {
+        "date": "2027-02-07",
+        "place": "Makuhari Messe - Event Hall, Chiba",
+        "tracklist": []
+      },
+      {
+        "date": "2027-02-21",
+        "place": "Bunka Gakuen HBG Hall, Hiroshima",
+        "tracklist": []
+      },
+      {
+        "date": "2027-02-27",
+        "place": "Grand Cube Osaka (Osaka International Convention Center), Osaka",
+        "tracklist": []
+      },
+      {
+        "date": "2027-03-06",
+        "place": "Fukuoka Sun Palace Hotel & Hall, Fukuoka",
+        "tracklist": []
+      },
+      {
+        "date": "2027-03-21",
+        "place": "Niigata Kenmin Kaikan - Main Hall, Niigata",
+        "tracklist": []
+      },
+      {
+        "date": "2027-04-03",
+        "place": "Kenshin Koriyama Bunka Center - Main Hall, Fukushima",
+        "tracklist": []
+      },
+      {
+        "date": "2027-04-10",
+        "place": "Nagoya Kokusai Kaigijou - Century Hall, Aichi",
+        "tracklist": []
+      },
+      {
+        "date": "2027-04-24",
+        "place": "Keio Arena TOKYO, Tokyo",
+        "tracklist": []
+      },
+      {
+        "date": "2027-04-25",
+        "place": "Keio Arena TOKYO, Tokyo",
+        "tracklist": []
+      }
+    ],
+    "bluray_release": [],
+    "audio_release": "",
+    "image_path": [],
+    "buttons": [
+      {
+        "name": "LIVE Info",
+        "href": "https://www.inoriminase.com/special/2027/sgf/"
+      }
+    ]
+  },
+  {
     "name": "Inori Minase OPEN AIR LIVE 2026 Summer Challenger",
     "live": [
       {

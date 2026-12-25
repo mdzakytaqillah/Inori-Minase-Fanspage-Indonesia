@@ -61,7 +61,12 @@
         }
       ],
       "additional": "",
-      "buttons": []
+      "buttons": [
+        {
+          "text": "DIGITAL",
+          "href": "https://inoriminase.lnk.to/snowglobefactory"
+        }
+      ]
     },
     {
       "id": "78",
